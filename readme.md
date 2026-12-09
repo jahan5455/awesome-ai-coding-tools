@@ -78,6 +78,7 @@ Ideal for developers, teams, researchers, and tech enthusiasts looking to levera
 - **[Refact.ai](https://refact.ai/)**: AI-driven refactoring and code optimization for cleaner codebases.
 - **[Codiga](https://www.codiga.io/)**: AI-powered static code analysis for security and quality checks.
 - **[DeepCode](https://www.deepcode.ai/)**: AI-based code review tool for detecting bugs and vulnerabilities.
+ - **[DetectCodeAI](https://detectcodeai.com/accuracy)**: AI code detection tool that gives a probability estimate with line-by-line signals and confidence scores. Free tier available.
 - **[ReSharper](https://www.jetbrains.com/resharper/)**: AI-enhanced refactoring and code quality tool for .NET developers.
 
 ---
